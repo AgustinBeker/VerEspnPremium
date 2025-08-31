@@ -1,0 +1,17 @@
+{
+  "name": "stremio-iptv-addon",
+  "version": "1.0.0",
+  "description": "Stremio IPTV Add-on (reads M3U from env M3U_URL)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
